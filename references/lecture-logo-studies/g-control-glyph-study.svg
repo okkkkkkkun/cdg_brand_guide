@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 960" role="img" aria-labelledby="title description">
+  <title id="title">CDG・G基準字形スタディ</title>
+  <desc id="description">既存フォントを使わず、12単位グリッドと幾何学形状から描いたGの試作。3種類の線幅を淡青地と反転した青地で比較する。薄い線は作図ガイド。</desc>
+  <defs>
+    <style>text { font-family: "Yu Gothic", "Meiryo", "Segoe UI", sans-serif; }</style>
+    <pattern id="grid-pale" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M12 0H0V12" fill="none" stroke="#E85D04" stroke-width="0.7" opacity="0.78" />
+    </pattern>
+    <pattern id="grid-blue" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M12 0H0V12" fill="none" stroke="#FFFFFF" stroke-width="0.7" opacity="0.9" />
+    </pattern>
+    <g id="glyph-g" fill="none" stroke-linejoin="round">
+      <path d="M9.5 1.2 A6 6 0 1 0 12 6.4" stroke-linecap="butt" />
+      <path d="M6 6.4 H9.5 V7.6" stroke-linecap="butt" />
+    </g>
+  </defs>
+  <rect width="1600" height="960" fill="#FFFFFF" />
+  <text x="48" y="60" fill="#2D2D2D" font-size="28" font-weight="700">CDG / G 基準字形スタディ</text>
+  <text x="48" y="96" fill="#475569" font-size="16">文字高12単位 / 円弧はグリッド由来 / ずらし45度 / ずらし量は線幅の0.5倍</text>
+  <text x="48" y="122" fill="#475569" font-size="14">Gは既存フォントではなく、幾何学形状から描いたSVGパスです。薄い線は作図ガイドです。</text>
+
+  <g transform="translate(48 160)">
+    <text x="0" y="0" fill="#2D2D2D" font-size="17" font-weight="700">01 / 線幅 2.5U</text>
+    <rect x="0" y="28" width="208" height="220" fill="#D9EAFA" />
+    <rect x="252" y="28" width="208" height="220" fill="#0056D6" />
+    <g transform="translate(24.6 73.4) scale(12)" fill="none" stroke-linecap="butt" stroke-linejoin="round">
+      <use href="#glyph-g" stroke="#0056D6" stroke-width="2.5" />
+      <use href="#glyph-g" transform="translate(-0.8839 -0.8839)" stroke="#D9EAFA" stroke-width="2.5" />
+    </g>
+    <g transform="translate(276.6 73.4) scale(12)" fill="none" stroke-linecap="butt" stroke-linejoin="round">
+      <use href="#glyph-g" stroke="#D9EAFA" stroke-width="2.5" />
+      <use href="#glyph-g" transform="translate(-0.8839 -0.8839)" stroke="#0056D6" stroke-width="2.5" />
+    </g>
+    <rect x="24.6" y="73.4" width="144" height="144" fill="url(#grid-pale)" />
+    <rect x="276.6" y="73.4" width="144" height="144" fill="url(#grid-blue)" />
+    <text x="0" y="276" fill="#2D2D2D" font-size="13">淡青地 / 青い字形</text>
+    <text x="252" y="276" fill="#2D2D2D" font-size="13">青地 / 淡青の字形</text>
+    <text x="0" y="314" fill="#475569" font-size="13">ずらし 1.25U / ベクトル -0.88, -0.88</text>
+  </g>
+
+  <g transform="translate(560 160)">
+    <text x="0" y="0" fill="#2D2D2D" font-size="17" font-weight="700">02 / 線幅 3U</text>
+    <rect x="0" y="28" width="208" height="220" fill="#D9EAFA" />
+    <rect x="252" y="28" width="208" height="220" fill="#0056D6" />
+    <g transform="translate(24.6 73.4) scale(12)" fill="none" stroke-linecap="butt" stroke-linejoin="round">
+      <use href="#glyph-g" stroke="#0056D6" stroke-width="3" />
+      <use href="#glyph-g" transform="translate(-1.0607 -1.0607)" stroke="#D9EAFA" stroke-width="3" />
+    </g>
+    <g transform="translate(276.6 73.4) scale(12)" fill="none" stroke-linecap="butt" stroke-linejoin="round">
+      <use href="#glyph-g" stroke="#D9EAFA" stroke-width="3" />
+      <use href="#glyph-g" transform="translate(-1.0607 -1.0607)" stroke="#0056D6" stroke-width="3" />
+    </g>
+    <rect x="24.6" y="73.4" width="144" height="144" fill="url(#grid-pale)" />
+    <rect x="276.6" y="73.4" width="144" height="144" fill="url(#grid-blue)" />
+    <text x="0" y="276" fill="#2D2D2D" font-size="13">淡青地 / 青い字形</text>
+    <text x="252" y="276" fill="#2D2D2D" font-size="13">青地 / 淡青の字形</text>
+    <text x="0" y="314" fill="#475569" font-size="13">ずらし 1.5U / ベクトル -1.06, -1.06</text>
+  </g>
+
+  <g transform="translate(1072 160)">
+    <text x="0" y="0" fill="#2D2D2D" font-size="17" font-weight="700">03 / 線幅 3.5U</text>
+    <rect x="0" y="28" width="208" height="220" fill="#D9EAFA" />
+    <rect x="252" y="28" width="208" height="220" fill="#0056D6" />
+    <g transform="translate(24.6 73.4) scale(12)" fill="none" stroke-linecap="butt" stroke-linejoin="round">
+      <use href="#glyph-g" stroke="#0056D6" stroke-width="3.5" />
+      <use href="#glyph-g" transform="translate(-1.2374 -1.2374)" stroke="#D9EAFA" stroke-width="3.5" />
+    </g>
+    <g transform="translate(276.6 73.4) scale(12)" fill="none" stroke-linecap="butt" stroke-linejoin="round">
+      <use href="#glyph-g" stroke="#D9EAFA" stroke-width="3.5" />
+      <use href="#glyph-g" transform="translate(-1.2374 -1.2374)" stroke="#0056D6" stroke-width="3.5" />
+    </g>
+    <rect x="24.6" y="73.4" width="144" height="144" fill="url(#grid-pale)" />
+    <rect x="276.6" y="73.4" width="144" height="144" fill="url(#grid-blue)" />
+    <text x="0" y="276" fill="#2D2D2D" font-size="13">淡青地 / 青い字形</text>
+    <text x="252" y="276" fill="#2D2D2D" font-size="13">青地 / 淡青の字形</text>
+    <text x="0" y="314" fill="#475569" font-size="13">ずらし 1.75U / ベクトル -1.24, -1.24</text>
+  </g>
+
+  <line x1="48" y1="510" x2="1552" y2="510" stroke="#E5E7EB" stroke-width="1" />
+  <text x="48" y="550" fill="#2D2D2D" font-size="18" font-weight="700">検証中の造形ルール</text>
+  <text x="48" y="584" fill="#475569" font-size="15">文字高: 12単位 / 円弧半径: 6単位 / 基準形から左上へ45度 / ずらし量: 各線幅の0.5倍</text>
+  <text x="48" y="612" fill="#475569" font-size="15">薄い線は1単位ごとの作図ガイドです。完成ロゴでは非表示にし、反転版は形を変えず色だけを入れ替えます。</text>
+  <text x="48" y="660" fill="#2D2D2D" font-size="14" font-weight="700">試作段階</text>
+  <text x="48" y="686" fill="#475569" font-size="14">Gは既存フォントを使わず幾何学形状から描いたSVGパスです。線幅・円弧・光学補正は未確定です。</text>
+
+  <rect x="1220" y="530" width="332" height="242" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1" />
+  <text x="1240" y="556" fill="#2D2D2D" font-size="16" font-weight="700">基準形 / ずらしなし</text>
+  <g transform="translate(1314 572) scale(12)" fill="none" stroke="#2D2D2D" stroke-width="3" stroke-linecap="butt" stroke-linejoin="round">
+    <use href="#glyph-g" />
+  </g>
+  <text x="1240" y="748" fill="#475569" font-size="14">黒字・白地 / 線幅 3U</text>
+</svg>

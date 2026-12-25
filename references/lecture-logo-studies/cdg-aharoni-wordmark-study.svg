@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" role="img" aria-labelledby="title description">
+  <title id="title">CDG Aharoniワードマークスタディ</title>
+  <desc id="description">Aharoni書体を使ったCDG文字ロゴとHACK THE GRIDワードマークの内部検討用プレビュー。通常色と反転色を比較する。フォントは埋め込まれていない。</desc>
+  <style>
+    .ui { font-family: "Yu Gothic", "Meiryo", "Segoe UI", sans-serif; }
+    .display { font-family: "Aharoni", "Arial Black", sans-serif; font-weight: 900; }
+  </style>
+  <rect width="1400" height="900" fill="#FFFFFF" />
+  <text class="ui" x="54" y="58" fill="#2D2D2D" font-size="28" font-weight="700">CDG ワードマーク・スタディ</text>
+  <text class="ui" x="54" y="92" fill="#475569" font-size="15">Aharoni / 欧文Display書体の暫定候補</text>
+
+  <text class="ui" x="54" y="142" fill="#475569" font-size="13" font-weight="700">01 / POSITIVE</text>
+  <rect x="54" y="164" width="618" height="306" fill="#D9EAFA" />
+  <text class="display" x="88" y="395" fill="#0056D6" font-size="244">CDG</text>
+  <text class="ui" x="92" y="438" fill="#2D2D2D" font-size="13" font-weight="700">COMPUTATIONAL DESIGN GROUP</text>
+
+  <text class="ui" x="728" y="142" fill="#475569" font-size="13" font-weight="700">02 / REVERSED</text>
+  <rect x="728" y="164" width="618" height="306" fill="#0056D6" />
+  <text class="display" x="762" y="395" fill="#D9EAFA" font-size="244">CDG</text>
+  <text class="ui" x="766" y="438" fill="#FFFFFF" font-size="13" font-weight="700">COMPUTATIONAL DESIGN GROUP</text>
+
+  <line x1="54" y1="510" x2="1346" y2="510" stroke="#D7DEE7" />
+  <text class="ui" x="54" y="552" fill="#475569" font-size="13" font-weight="700">WORDMARK / HACK THE GRID</text>
+  <text class="display" x="54" y="690" fill="#2D2D2D" font-size="116">HACK THE GRID</text>
+  <text class="ui" x="58" y="728" fill="#475569" font-size="13">「設計の枠を読み解き、自在に組み替える」</text>
+
+  <rect x="54" y="772" width="1292" height="1" fill="#D7DEE7" />
+  <text class="ui" x="54" y="812" fill="#475569" font-size="12">内部検討用：Aharoniを文字として配置した案。書体データは埋め込んでいません。</text>
+  <text class="ui" x="54" y="838" fill="#475569" font-size="12">独自の幾何学ルールは未適用。公開・配布用途は書体の利用条件と表示環境を確認してから判断します。</text>
+</svg>

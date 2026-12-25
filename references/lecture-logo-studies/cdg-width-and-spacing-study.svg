@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title description">
+  <title id="title">CDG字幅・文字間比較スタディ</title>
+  <desc id="description">CDGとHACK THE GRIDの表示で、字形幅と送り幅の影響を分けて比較する。横幅縮小はプロポーション検討用の仮処理で、完成字形ではない。</desc>
+  <defs>
+    <style>text { font-family: "Yu Gothic", "Meiryo", "Segoe UI", sans-serif; }</style>
+    <path id="glyph-C" fill-rule="evenodd" d="M10.24 1.76 A6 6 0 1 0 10.24 10.24 L8.12 8.12 A3 3 0 1 1 8.12 3.88 Z" />
+    <path id="glyph-D" fill-rule="evenodd" d="M0 0 H6 A6 6 0 0 1 6 12 H0 Z M3 3 V9 H6 A3 3 0 0 0 6 3 Z" />
+    <g id="glyph-G">
+      <use href="#glyph-C" />
+      <path d="M6 4.8 H12 V7.8 H9 V9.5 H6 Z" />
+    </g>
+    <path id="glyph-H" d="M0 0 H3 V4.5 H9 V0 H12 V12 H9 V7.5 H3 V12 H0 Z" />
+    <path id="glyph-A" fill-rule="evenodd" d="M0 12 L4 0 H8 L12 12 H9 L8.1 9 H3.9 L3 12 Z M4.8 6.6 H7.2 L6 3.4 Z" />
+    <path id="glyph-K" d="M0 0 H3 V4.6 L8.4 0 H12 L6.2 5.6 L12 12 H8.4 L3 6.8 V12 H0 Z" />
+    <path id="glyph-T" d="M0 0 H12 V3 H7.5 V12 H4.5 V3 H0 Z" />
+    <path id="glyph-E" d="M0 0 H12 V3 H3 V4.5 H10 V7.5 H3 V9 H12 V12 H0 Z" />
+    <g id="glyph-R">
+      <use href="#glyph-D" />
+      <path d="M5.5 6 L12 12 H8.2 L3.2 6.8 Z" />
+    </g>
+    <path id="glyph-I" d="M1 0 H11 V2.5 H7.25 V9.5 H11 V12 H1 V9.5 H4.75 V2.5 H1 Z" />
+  </defs>
+  <rect width="1600" height="900" fill="#FFFFFF" />
+  <text x="40" y="52" fill="#2D2D2D" font-size="26" font-weight="700">CDG 字幅・文字間の比較</text>
+  <text x="40" y="84" fill="#475569" font-size="15">字形の幅と送り幅を分けて確認 / 大文字高12単位 / 黒字・白地</text>
+
+  <g transform="translate(32 118)">
+    <rect width="374" height="690" fill="#FFFFFF" stroke="#E5E7EB" />
+    <text x="18" y="32" fill="#2D2D2D" font-size="17" font-weight="700">A / 基準</text>
+    <text x="18" y="56" fill="#475569" font-size="12">字幅12U・送り14U</text>
+    <g transform="translate(28 96) scale(7.4)">
+      <use href="#glyph-C" fill="#2D2D2D" />
+      <use href="#glyph-D" transform="translate(14 0)" fill="#2D2D2D" />
+      <use href="#glyph-G" transform="translate(28 0)" fill="#2D2D2D" />
+    </g>
+    <text x="18" y="220" fill="#475569" font-size="12">CDG</text>
+    <g transform="translate(18 270) scale(1.95)">
+      <use href="#glyph-H" fill="#2D2D2D" /> <use href="#glyph-A" transform="translate(14 0)" fill="#2D2D2D" /> <use href="#glyph-C" transform="translate(28 0)" fill="#2D2D2D" /> <use href="#glyph-K" transform="translate(42 0)" fill="#2D2D2D" /> <use href="#glyph-T" transform="translate(60 0)" fill="#2D2D2D" /> <use href="#glyph-H" transform="translate(74 0)" fill="#2D2D2D" /> <use href="#glyph-E" transform="translate(88 0)" fill="#2D2D2D" /> <use href="#glyph-G" transform="translate(106 0)" fill="#2D2D2D" /> <use href="#glyph-R" transform="translate(120 0)" fill="#2D2D2D" /> <use href="#glyph-I" transform="translate(134 0)" fill="#2D2D2D" /> <use href="#glyph-D" transform="translate(148 0)" fill="#2D2D2D" />
+    </g>
+    <text x="18" y="330" fill="#475569" font-size="12">HACK THE GRID</text>
+    <text x="18" y="646" fill="#475569" font-size="12">現状の基準</text>
+  </g>
+
+  <g transform="translate(428 118)">
+    <rect width="374" height="690" fill="#FFFFFF" stroke="#E5E7EB" />
+    <text x="18" y="32" fill="#2D2D2D" font-size="17" font-weight="700">B / 字形を細身に</text>
+    <text x="18" y="56" fill="#475569" font-size="12">字幅11U・送り14U</text>
+    <g transform="translate(28 96) scale(7.4)">
+      <use href="#glyph-C" transform="translate(0.5 0) scale(0.9167 1)" fill="#2D2D2D" />
+      <use href="#glyph-D" transform="translate(14.5 0) scale(0.9167 1)" fill="#2D2D2D" />
+      <use href="#glyph-G" transform="translate(28.5 0) scale(0.9167 1)" fill="#2D2D2D" />
+    </g>
+    <text x="18" y="220" fill="#475569" font-size="12">CDG</text>
+    <g transform="translate(18 270) scale(1.95)">
+      <use href="#glyph-H" transform="translate(0.5 0) scale(0.9167 1)" fill="#2D2D2D" /> <use href="#glyph-A" transform="translate(14.5 0) scale(0.9167 1)" fill="#2D2D2D" /> <use href="#glyph-C" transform="translate(28.5 0) scale(0.9167 1)" fill="#2D2D2D" /> <use href="#glyph-K" transform="translate(42.5 0) scale(0.9167 1)" fill="#2D2D2D" /> <use href="#glyph-T" transform="translate(60.5 0) scale(0.9167 1)" fill="#2D2D2D" /> <use href="#glyph-H" transform="translate(74.5 0) scale(0.9167 1)" fill="#2D2D2D" /> <use href="#glyph-E" transform="translate(88.5 0) scale(0.9167 1)" fill="#2D2D2D" /> <use href="#glyph-G" transform="translate(106.5 0) scale(0.9167 1)" fill="#2D2D2D" /> <use href="#glyph-R" transform="translate(120.5 0) scale(0.9167 1)" fill="#2D2D2D" /> <use href="#glyph-I" transform="translate(134.5 0) scale(0.9167 1)" fill="#2D2D2D" /> <use href="#glyph-D" transform="translate(148.5 0) scale(0.9167 1)" fill="#2D2D2D" />
+    </g>
+    <text x="18" y="330" fill="#475569" font-size="12">HACK THE GRID</text>
+    <text x="18" y="646" fill="#475569" font-size="12">字形幅を約8%縮小した参考表示。</text>
+    <text x="18" y="666" fill="#475569" font-size="12">線幅も縮むため、最終輪郭では描き直す。</text>
+  </g>
+
+  <g transform="translate(824 118)">
+    <rect width="374" height="690" fill="#FFFFFF" stroke="#E5E7EB" />
+    <text x="18" y="32" fill="#2D2D2D" font-size="17" font-weight="700">C / 文字間を詰める</text>
+    <text x="18" y="56" fill="#475569" font-size="12">字幅12U・送り13U</text>
+    <g transform="translate(28 96) scale(7.4)">
+      <use href="#glyph-C" fill="#2D2D2D" />
+      <use href="#glyph-D" transform="translate(13 0)" fill="#2D2D2D" />
+      <use href="#glyph-G" transform="translate(26 0)" fill="#2D2D2D" />
+    </g>
+    <text x="18" y="220" fill="#475569" font-size="12">CDG</text>
+    <g transform="translate(18 270) scale(1.95)">
+      <use href="#glyph-H" fill="#2D2D2D" /> <use href="#glyph-A" transform="translate(13 0)" fill="#2D2D2D" /> <use href="#glyph-C" transform="translate(26 0)" fill="#2D2D2D" /> <use href="#glyph-K" transform="translate(39 0)" fill="#2D2D2D" /> <use href="#glyph-T" transform="translate(55 0)" fill="#2D2D2D" /> <use href="#glyph-H" transform="translate(68 0)" fill="#2D2D2D" /> <use href="#glyph-E" transform="translate(81 0)" fill="#2D2D2D" /> <use href="#glyph-G" transform="translate(99 0)" fill="#2D2D2D" /> <use href="#glyph-R" transform="translate(112 0)" fill="#2D2D2D" /> <use href="#glyph-I" transform="translate(125 0)" fill="#2D2D2D" /> <use href="#glyph-D" transform="translate(138 0)" fill="#2D2D2D" />
+    </g>
+    <text x="18" y="330" fill="#475569" font-size="12">HACK THE GRID</text>
+    <text x="18" y="646" fill="#475569" font-size="12">字形は維持。送り幅だけを14Uから13Uに変更。</text>
+  </g>
+
+  <g transform="translate(1220 118)">
+    <rect width="348" height="690" fill="#FFFFFF" stroke="#E5E7EB" />
+    <text x="18" y="32" fill="#2D2D2D" font-size="17" font-weight="700">D / 両方を調整</text>
+    <text x="18" y="56" fill="#475569" font-size="12">字幅11U・送り13U</text>
+    <g transform="translate(22 96) scale(7.4)">
+      <use href="#glyph-C" transform="translate(0.5 0) scale(0.9167 1)" fill="#2D2D2D" />
+      <use href="#glyph-D" transform="translate(13.5 0) scale(0.9167 1)" fill="#2D2D2D" />
+      <use href="#glyph-G" transform="translate(26.5 0) scale(0.9167 1)" fill="#2D2D2D" />
+    </g>
+    <text x="18" y="220" fill="#475569" font-size="12">CDG</text>
+    <g transform="translate(14 270) scale(1.82)">
+      <use href="#glyph-H" transform="translate(0.5 0) scale(0.9167 1)" fill="#2D2D2D" /> <use href="#glyph-A" transform="translate(13.5 0) scale(0.9167 1)" fill="#2D2D2D" /> <use href="#glyph-C" transform="translate(26.5 0) scale(0.9167 1)" fill="#2D2D2D" /> <use href="#glyph-K" transform="translate(39.5 0) scale(0.9167 1)" fill="#2D2D2D" /> <use href="#glyph-T" transform="translate(55.5 0) scale(0.9167 1)" fill="#2D2D2D" /> <use href="#glyph-H" transform="translate(68.5 0) scale(0.9167 1)" fill="#2D2D2D" /> <use href="#glyph-E" transform="translate(81.5 0) scale(0.9167 1)" fill="#2D2D2D" /> <use href="#glyph-G" transform="translate(99.5 0) scale(0.9167 1)" fill="#2D2D2D" /> <use href="#glyph-R" transform="translate(112.5 0) scale(0.9167 1)" fill="#2D2D2D" /> <use href="#glyph-I" transform="translate(125.5 0) scale(0.9167 1)" fill="#2D2D2D" /> <use href="#glyph-D" transform="translate(138.5 0) scale(0.9167 1)" fill="#2D2D2D" />
+    </g>
+    <text x="18" y="330" fill="#475569" font-size="12">HACK THE GRID</text>
+    <text x="18" y="646" fill="#475569" font-size="12">字形幅と送り幅の両方を比較。横圧縮は検討用。</text>
+  </g>
+
+  <text x="40" y="850" fill="#475569" font-size="14">比較用の初期スタディです。横圧縮は字形の線幅も変えるため、最終案では輪郭を引き直して太さを保ちます。</text>
+</svg>

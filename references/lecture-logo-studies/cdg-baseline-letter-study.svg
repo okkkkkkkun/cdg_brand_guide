@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 940" role="img" aria-labelledby="title description">
+  <title id="title">CDG基準字形スタディ</title>
+  <desc id="description">C、D、および右端の構造が異なるGの基準形を比較する。全て既存フォントではなく幾何学形状から作成し、文字高12単位、線幅3単位、黒字白地、ずらしなし。薄いグリッド線は作図ガイド。</desc>
+  <defs>
+    <style>text { font-family: "Yu Gothic", "Meiryo", "Segoe UI", sans-serif; }</style>
+    <pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse">
+      <path d="M15 0H0V15" fill="none" stroke="#E85D04" stroke-width="0.7" opacity="0.72" />
+    </pattern>
+    <path id="glyph-c" d="M9.5 1.2 A6 6 0 1 0 12 6.4" />
+    <path id="glyph-d" d="M1 0 V12 M1 0 H6 A6 6 0 0 1 6 12 H1" />
+    <g id="glyph-g-outer" fill="none" stroke="#2D2D2D" stroke-width="3" stroke-linecap="butt" stroke-linejoin="miter">
+      <use href="#glyph-c" />
+      <path d="M6 6.4 H12 V8.4" />
+    </g>
+    <g id="glyph-g-inset" fill="none" stroke="#2D2D2D" stroke-width="3" stroke-linecap="butt" stroke-linejoin="miter">
+      <use href="#glyph-c" />
+      <path d="M6 6.4 H9 V9" />
+    </g>
+    <g id="glyph-g-diagonal" fill="none" stroke="#2D2D2D" stroke-width="3" stroke-linecap="butt" stroke-linejoin="miter">
+      <use href="#glyph-c" />
+      <path d="M6 6.4 H10.5 L9.5 7.4" />
+    </g>
+  </defs>
+
+  <rect width="1600" height="940" fill="#FFFFFF" />
+  <text x="56" y="60" fill="#2D2D2D" font-size="28" font-weight="700">CDG 基準字形スタディ</text>
+  <text x="56" y="96" fill="#475569" font-size="16">ずらしなし / 黒字・白地 / 文字高12単位 / 線幅3単位</text>
+  <text x="56" y="122" fill="#475569" font-size="14">C・Dと、Gの右端3案を同じグリッドで比較。薄い線は前面に重ねた作図ガイドです。</text>
+
+  <g transform="translate(56 160)">
+    <rect width="288" height="620" fill="#FFFFFF" stroke="#E5E7EB" />
+    <text x="20" y="34" fill="#2D2D2D" font-size="20" font-weight="700">C / 基準形</text>
+    <g transform="translate(54 82) scale(15)" fill="none" stroke="#2D2D2D" stroke-width="3" stroke-linecap="butt" stroke-linejoin="miter">
+      <use href="#glyph-c" />
+    </g>
+    <rect x="54" y="82" width="180" height="180" fill="url(#grid)" />
+    <text x="20" y="300" fill="#475569" font-size="14">12単位高の円弧を</text>
+    <text x="20" y="322" fill="#475569" font-size="14">基準にしたC</text>
+    <text x="20" y="560" fill="#2D2D2D" font-size="13">円弧半径 6U</text>
+    <text x="20" y="583" fill="#2D2D2D" font-size="13">線幅 3U</text>
+  </g>
+
+  <g transform="translate(368 160)">
+    <rect width="288" height="620" fill="#FFFFFF" stroke="#E5E7EB" />
+    <text x="20" y="34" fill="#2D2D2D" font-size="20" font-weight="700">D / 基準形</text>
+    <g transform="translate(54 82) scale(15)" fill="none" stroke="#2D2D2D" stroke-width="3" stroke-linecap="butt" stroke-linejoin="miter">
+      <use href="#glyph-d" />
+    </g>
+    <rect x="54" y="82" width="180" height="180" fill="url(#grid)" />
+    <text x="20" y="300" fill="#475569" font-size="14">直線の幹と半円弧を</text>
+    <text x="20" y="322" fill="#475569" font-size="14">組み合わせたD</text>
+    <text x="20" y="560" fill="#2D2D2D" font-size="13">文字高 12U</text>
+    <text x="20" y="583" fill="#2D2D2D" font-size="13">線幅 3U</text>
+  </g>
+
+  <g transform="translate(680 160)">
+    <rect width="288" height="620" fill="#FFFFFF" stroke="#E5E7EB" />
+    <text x="20" y="34" fill="#2D2D2D" font-size="20" font-weight="700">G / 案A</text>
+    <text x="20" y="58" fill="#475569" font-size="13">外周接続型</text>
+    <g transform="translate(54 82) scale(15)">
+      <use href="#glyph-g-outer" />
+    </g>
+    <rect x="54" y="82" width="180" height="180" fill="url(#grid)" />
+    <text x="20" y="300" fill="#475569" font-size="14">横棒を外周まで伸ばし、</text>
+    <text x="20" y="322" fill="#475569" font-size="14">外側の縦画へつなぐ</text>
+    <text x="20" y="560" fill="#2D2D2D" font-size="13">ずらしなし</text>
+    <text x="20" y="583" fill="#2D2D2D" font-size="13">線幅 3U</text>
+  </g>
+
+  <g transform="translate(992 160)">
+    <rect width="288" height="620" fill="#FFFFFF" stroke="#E5E7EB" />
+    <text x="20" y="34" fill="#2D2D2D" font-size="20" font-weight="700">G / 案B</text>
+    <text x="20" y="58" fill="#475569" font-size="13">内側スパー型</text>
+    <g transform="translate(54 82) scale(15)">
+      <use href="#glyph-g-inset" />
+    </g>
+    <rect x="54" y="82" width="180" height="180" fill="url(#grid)" />
+    <text x="20" y="300" fill="#475569" font-size="14">横棒を内側で止め、</text>
+    <text x="20" y="322" fill="#475569" font-size="14">短い縦画でGを示す</text>
+    <text x="20" y="560" fill="#2D2D2D" font-size="13">ずらしなし</text>
+    <text x="20" y="583" fill="#2D2D2D" font-size="13">線幅 3U</text>
+  </g>
+
+  <g transform="translate(1304 160)">
+    <rect width="288" height="620" fill="#FFFFFF" stroke="#E5E7EB" />
+    <text x="20" y="34" fill="#2D2D2D" font-size="20" font-weight="700">G / 案C</text>
+    <text x="20" y="58" fill="#475569" font-size="13">斜め終端型</text>
+    <g transform="translate(54 82) scale(15)">
+      <use href="#glyph-g-diagonal" />
+    </g>
+    <rect x="54" y="82" width="180" height="180" fill="url(#grid)" />
+    <text x="20" y="300" fill="#475569" font-size="14">横棒の先端を斜めに</text>
+    <text x="20" y="322" fill="#475569" font-size="14">処理して輪郭を締める</text>
+    <text x="20" y="560" fill="#2D2D2D" font-size="13">ずらしなし</text>
+    <text x="20" y="583" fill="#2D2D2D" font-size="13">線幅 3U</text>
+  </g>
+
+  <text x="56" y="840" fill="#475569" font-size="14">既存フォントは使わず、幾何学形状から作成。薄いグリッド線は作図ガイドで、完成形では非表示です。</text>
+  <text x="56" y="868" fill="#475569" font-size="14">全案は基準形の比較用です。Gの読みやすさと右端の処理を確認してから、ずらし操作を加えます。</text>
+</svg>

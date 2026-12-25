@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title description">
+  <title id="title">CDG D字形プロポーションスタディ</title>
+  <desc id="description">文字高12単位、線幅3単位のDを、幅12単位と幅11単位で比較する。既存フォントではなく幾何学形状から作った試作。</desc>
+  <defs>
+    <style>text { font-family: "Yu Gothic", "Meiryo", "Segoe UI", sans-serif; }</style>
+    <pattern id="grid-wide" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#E85D04" stroke-width="0.7" opacity="0.72" />
+    </pattern>
+    <pattern id="grid-narrow" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#E85D04" stroke-width="0.7" opacity="0.72" />
+    </pattern>
+    <path id="d-wide" fill-rule="evenodd" d="M0 0 H6 A6 6 0 0 1 6 12 H0 Z M3 3 V9 H6 A3 3 0 0 0 6 3 Z" />
+    <path id="d-narrow" fill-rule="evenodd" d="M0 0 H5.5 A5.5 6 0 0 1 5.5 12 H0 Z M3 3 V9 H5.5 A2.5 3 0 0 0 5.5 3 Z" />
+  </defs>
+
+  <rect width="1200" height="700" fill="#FFFFFF" />
+  <text x="48" y="58" fill="#2D2D2D" font-size="28" font-weight="700">CDG / D字形プロポーション</text>
+  <text x="48" y="94" fill="#475569" font-size="16">文字高12単位 / 線幅3単位 / ずらしなし / 黒字・白地</text>
+  <text x="48" y="120" fill="#475569" font-size="14">幅だけを変え、カウンターと見た目の重心を比較します。</text>
+
+  <g transform="translate(48 156)">
+    <rect width="520" height="480" fill="#FFFFFF" stroke="#E5E7EB" />
+    <text x="24" y="36" fill="#2D2D2D" font-size="20" font-weight="700">案A / 幅12 : 高さ12</text>
+    <g transform="translate(130 72) scale(28)">
+      <use href="#d-wide" fill="#2D2D2D" />
+    </g>
+    <rect x="130" y="72" width="336" height="336" fill="url(#grid-wide)" />
+    <text x="24" y="438" fill="#475569" font-size="14">基準形。対称性と安定感がある一方、やや幅広に見える可能性。</text>
+  </g>
+
+  <g transform="translate(632 156)">
+    <rect width="520" height="480" fill="#FFFFFF" stroke="#E5E7EB" />
+    <text x="24" y="36" fill="#2D2D2D" font-size="20" font-weight="700">案B / 幅11 : 高さ12 / 有力候補</text>
+    <g transform="translate(144 72) scale(28)">
+      <use href="#d-narrow" fill="#2D2D2D" />
+    </g>
+    <rect x="144" y="72" width="308" height="336" fill="url(#grid-narrow)" />
+    <text x="24" y="438" fill="#475569" font-size="14">約8%細くした案。カウンターと線幅の見え方は要確認。</text>
+  </g>
+
+  <text x="48" y="674" fill="#475569" font-size="13">比較用の幾何学パスです。最終的なDはC・Gと並べ、字間と光学補正を含めて調整します。</text>
+</svg>

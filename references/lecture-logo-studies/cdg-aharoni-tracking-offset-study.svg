@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" role="img" aria-labelledby="title description">
+  <title id="title">Aharoni字間調整とずらしの工程スタディ</title>
+  <desc id="description">Aharoniで組んだCDGを標準字間、手動で字間調整、調整後に45度ずらして二色化する順に比較する。通常色と反転色を示す。書体データは埋め込まない。</desc>
+  <style>
+    .ui { font-family: "Yu Gothic", "Meiryo", "Segoe UI", sans-serif; }
+    .display { font-family: "Aharoni", "Arial Black", sans-serif; font-weight: 900; }
+  </style>
+  <rect width="1400" height="900" fill="#FFFFFF" />
+  <text class="ui" x="42" y="52" fill="#2D2D2D" font-size="27" font-weight="700">Aharoni / 字間調整から二色ロゴへ</text>
+  <text class="ui" x="42" y="82" fill="#475569" font-size="14">順序の確認: 既定字間 → 字間を整える → 文字をずらして二色化</text>
+
+  <g transform="translate(36 118)">
+    <rect width="392" height="560" fill="#FFFFFF" stroke="#D7DEE7" />
+    <text class="ui" x="18" y="32" fill="#0056D6" font-size="12" font-weight="700">01 / Aharoniの既定字間</text>
+    <text class="display" x="22" y="220" fill="#0056D6" font-size="148">CDG</text>
+    <text class="ui" x="22" y="258" fill="#475569" font-size="12">まず字形と初期の文字間を確認</text>
+    <line x1="18" y1="294" x2="374" y2="294" stroke="#D7DEE7" />
+    <text class="ui" x="18" y="328" fill="#2D2D2D" font-size="12" font-weight="700">WORDMARK / HACK THE GRID</text>
+    <text class="display" x="18" y="430" fill="#2D2D2D" font-size="40">HACK THE GRID</text>
+    <text class="ui" x="18" y="504" fill="#475569" font-size="12">字間・組幅はまだ調整しない</text>
+  </g>
+
+  <g transform="translate(450 118)">
+    <rect width="392" height="560" fill="#FFFFFF" stroke="#D7DEE7" />
+    <text class="ui" x="18" y="32" fill="#0056D6" font-size="12" font-weight="700">02 / 手動で字間を調整</text>
+    <text class="display" x="22" y="220" fill="#0056D6" font-size="148">C</text>
+    <text class="display" x="128" y="220" fill="#0056D6" font-size="148">D</text>
+    <text class="display" x="247" y="220" fill="#0056D6" font-size="148">G</text>
+    <text class="ui" x="22" y="258" fill="#475569" font-size="12">字形の組み合わせを見て個別に配置</text>
+    <line x1="18" y1="294" x2="374" y2="294" stroke="#D7DEE7" />
+    <text class="ui" x="18" y="328" fill="#2D2D2D" font-size="12" font-weight="700">WORDMARK / 字間調整後</text>
+    <text class="display" x="18" y="430" fill="#2D2D2D" font-size="40" letter-spacing="-1.6">HACK THE GRID</text>
+    <text class="ui" x="18" y="504" fill="#475569" font-size="12">組幅と隣接文字の見え方を確認</text>
+  </g>
+
+  <g transform="translate(864 118)">
+    <rect width="500" height="560" fill="#FFFFFF" stroke="#D7DEE7" />
+    <text class="ui" x="18" y="32" fill="#0056D6" font-size="12" font-weight="700">03 / 字間調整後にずらして二色化</text>
+    <rect x="18" y="54" width="224" height="300" fill="#D9EAFA" />
+    <rect x="258" y="54" width="224" height="300" fill="#0056D6" />
+    <g class="display" font-size="105">
+      <text x="39" y="232" fill="#0056D6">C</text><text x="99" y="232" fill="#0056D6">D</text><text x="165" y="232" fill="#0056D6">G</text>
+      <text x="33" y="226" fill="#D9EAFA">C</text><text x="93" y="226" fill="#D9EAFA">D</text><text x="159" y="226" fill="#D9EAFA">G</text>
+      <text x="279" y="232" fill="#D9EAFA">C</text><text x="339" y="232" fill="#D9EAFA">D</text><text x="405" y="232" fill="#D9EAFA">G</text>
+      <text x="273" y="226" fill="#0056D6">C</text><text x="333" y="226" fill="#0056D6">D</text><text x="399" y="226" fill="#0056D6">G</text>
+    </g>
+    <text class="ui" x="30" y="330" fill="#2D2D2D" font-size="11">青地 / 淡青のずらし文字</text>
+    <text class="ui" x="270" y="330" fill="#FFFFFF" font-size="11">淡青地 / 青のずらし文字</text>
+    <text class="ui" x="18" y="394" fill="#475569" font-size="12">字間を整えた後に、全字共通のずらしを適用</text>
+    <text class="ui" x="18" y="418" fill="#475569" font-size="12">※字間・ずらし量は比較用の仮設定</text>
+    <line x1="18" y1="446" x2="482" y2="446" stroke="#D7DEE7" />
+    <text class="ui" x="18" y="478" fill="#2D2D2D" font-size="12" font-weight="700">ずらしは字間調整の後に行う</text>
+    <text class="ui" x="18" y="504" fill="#475569" font-size="12">書体データは埋め込みなし / Aharoniの利用条件確認が必要</text>
+  </g>
+
+  <line x1="36" y1="714" x2="1364" y2="714" stroke="#D7DEE7" />
+  <text class="ui" x="42" y="754" fill="#2D2D2D" font-size="16" font-weight="700">PPT案から反映する工程</text>
+  <text class="ui" x="42" y="786" fill="#475569" font-size="14">1. Aharoniの字形を確認　→　2. 文字間を視覚的に調整　→　3. 調整済みの文字列にずらしと二色を適用</text>
+  <text class="ui" x="42" y="834" fill="#475569" font-size="12">これは作業工程を示す内部スタディです。フォントの埋め込み・配布や、最終ロゴへの採用を示すものではありません。</text>
+</svg>

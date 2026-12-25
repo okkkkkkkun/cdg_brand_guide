@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0056D6">
+  <meta name="description" content="CDG ブランド戦略案。設計の問いを起点に、新しい選択肢を建築の質へつなぐ。">
+  <title>HACK THE GRID — CDG ブランド戦略案</title>
+  <style>
+    :root {
+      --blue: #0056D6;
+      --paper: #D9EAFA;
+      --ink: #2D2D2D;
+      --gutter: clamp(16px, 4.7vw, 92px);
+      --space: clamp(72px, 8vw, 146px);
+      --display: Aharoni, "Arial Black", Arial, sans-serif;
+      scroll-behavior: smooth;
+    }
+    * { box-sizing: border-box; }
+    body, h1, h2, h3, p, figure, ol { margin: 0; }
+    body {
+      color: var(--ink);
+      background: white;
+      font: 500 clamp(16px, 1.17vw, 20px)/2 "Yu Gothic", "Hiragino Kaku Gothic ProN", "Noto Sans JP", Meiryo, sans-serif;
+      line-break: strict;
+    }
+    a { color: inherit; text-decoration: none; }
+    a:hover { text-decoration: underline; text-underline-offset: .35em; }
+    :focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+    svg { display: block; width: 100%; height: auto; }
+    .wrap { width: min(100% - 2 * var(--gutter), 1680px); margin-inline: auto; }
+    .blue { background: var(--blue); color: white; }
+    .small { font: 700 13px/1.4 Arial, "Yu Gothic", sans-serif; }
+    .bar { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .mark { display: flex; align-items: center; gap: 16px; letter-spacing: .035em; }
+    .mark strong { font: 900 36px/.9 var(--display); letter-spacing: -.055em; }
+    .arrow { display: inline-flex; align-items: center; gap: 12px; }
+    .arrow svg { width: 18px; fill: none; stroke: currentColor; stroke-width: 1.5; }
+    .cover { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; }
+    .cover .bar { min-height: clamp(72px, 10svh, 104px); }
+    header { border-bottom: 1px solid #ffffff70; }
+    header nav { display: flex; gap: clamp(20px, 3vw, 58px); }
+    .poster {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 39% 61%;
+      align-items: center;
+      padding-block: 18px;
+    }
+    h1 { max-width: 59svh; }
+    .purpose { margin-top: clamp(26px, 4.6svh, 60px); font-size: clamp(18px, 1.85vw, 33px); font-weight: 700; line-height: 1.6; }
+    .model { width: 108%; margin-left: -4%; max-height: clamp(400px, 100svh - 180px, 75svh); }
+    .controls { border-top: 1px solid #ffffff70; }
+    .controls .arrow svg { width: 23px; }
+    .adjust { display: flex; gap: 20px; align-items: center; }
+    .adjust[hidden] { display: none; }
+    input[type="range"] {
+      appearance: none;
+      background: transparent;
+      color: white;
+      height: 44px;
+      width: clamp(122px, 16vw, 300px);
+      margin: 0;
+      cursor: ew-resize;
+    }
+    input::-webkit-slider-runnable-track { height: 1px; background: currentColor; }
+    input::-webkit-slider-thumb { appearance: none; width: 7px; height: 22px; margin-top: -10px; background: white; }
+    input::-moz-range-track { height: 1px; background: white; }
+    input::-moz-range-thumb { width: 7px; height: 22px; border: 0; border-radius: 0; background: white; }
+
+    section { padding-block: var(--space); }
+    .folio {
+      display: flex;
+      align-items: baseline;
+      gap: 18px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid;
+      margin-bottom: clamp(36px, 5vw, 96px);
+      color: var(--blue);
+    }
+    .folio span { font: 900 23px/1 var(--display); letter-spacing: -.04em; }
+    .folio small { margin-left: auto; font-size: 12px; }
+    .spread { display: grid; grid-template-columns: 1fr 1fr; gap: 7%; align-items: start; }
+    h2, h3 { font-weight: 700; letter-spacing: -.035em; font-feature-settings: "palt"; }
+    h2 { font-size: clamp(30px, 4.2vw, 78px); line-height: 1.32; }
+    h3 { font-size: clamp(21px, 1.85vw, 34px); line-height: 1.5; }
+    h3 + p { margin-top: 12px; }
+    p + p { margin-top: 1.3em; }
+    #position h2 { font-size: clamp(42px, 6.1vw, 114px); line-height: 1.22; }
+    #position h2 span { color: var(--blue); }
+    .lead { font-size: clamp(21px, 1.85vw, 33px); line-height: 1.65; font-weight: 700; }
+    #practice { background: var(--paper); }
+    #practice .spread { align-items: center; }
+    #practice h3 { margin-top: 1.6em; color: var(--blue); }
+    .plans { color: var(--blue); }
+    .plans svg { margin-block: 16px 24px; }
+    .plans figcaption { padding-top: 12px; border-top: 1px solid; }
+    #design { padding-bottom: 0; }
+    .principles { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: clamp(40px, 5vw, 84px); }
+    .principles svg { background: var(--paper); color: var(--blue); }
+    .principles div:last-child svg { background: var(--blue); color: var(--paper); }
+    .principles h3 { display: flex; align-items: baseline; gap: 14px; margin-top: 26px; }
+    .principles span { color: var(--blue); }
+    .principles p { padding-right: 12%; }
+    #plan h2 + p { margin-top: 26px; max-width: 28em; }
+    .schedule { padding: 0; list-style: none; }
+    .schedule li { border-bottom: 1px solid #2D2D2D40; padding-bottom: 22px; }
+    .schedule li + li { padding-top: 22px; }
+    .schedule h3 { display: flex; justify-content: space-between; align-items: baseline; }
+    .schedule span { font-size: 15px; color: var(--blue); }
+    .schedule p { margin-top: 5px; }
+    footer { padding-top: calc(var(--space) * .75); }
+    .closing { font-size: clamp(30px, 5vw, 92px); line-height: 1.35; font-weight: 700; letter-spacing: -.04em; }
+    footer .bar { margin-top: calc(var(--space) * .75); border-top: 1px solid #ffffff70; padding-block: 28px; }
+    footer .arrow svg { transform: rotate(180deg); }
+
+    @media screen and (max-width: 900px) {
+      .cover .bar { gap: 14px; }
+      .mark { gap: 10px; }
+      .mark strong { font-size: 30px; }
+      header nav { gap: 16px; }
+      .spread { gap: 5%; }
+      .lead { font-size: 2.35vw; }
+      .purpose { font-size: 1.95vw; }
+      .principles p { padding-right: 8%; }
+      .small { font-size: 12px; }
+    }
+    @media screen and (max-width: 740px) {
+      .cover .bar { min-height: 64px; gap: 8px; }
+      header { flex-wrap: wrap; padding-top: 18px; }
+      header nav { order: 1; width: 100%; justify-content: space-between; gap: 4px; }
+      header nav a { padding-block: 10px 15px; }
+      .mark { gap: 8px; font-size: clamp(10px, 3vw, 11px); }
+      .mark strong { font-size: 26px; }
+      .arrow { gap: 6px; }
+      header .arrow svg { width: 14px; }
+      .poster { grid-template-columns: 1fr; gap: 12px; padding-block: 32px 12px; }
+      h1 { width: min(62vw, max(212px, 33svh)); }
+      .purpose { margin-top: 20px; font-size: clamp(16px, 4.35vw, 21px); }
+      .model { width: 100%; margin: 0; max-height: max(250px, 46svh); }
+      .adjust { gap: 10px; }
+      input[type="range"] { width: 24vw; }
+      .controls .arrow svg { width: 18px; }
+      .folio { gap: 10px; padding-bottom: 12px; }
+      .folio span { font-size: 20px; }
+      .folio small { font-size: 11px; }
+      .spread, .principles { grid-template-columns: 1fr; gap: 36px; }
+      #position h2 { font-size: clamp(36px, 12vw, 68px); }
+      h2 { font-size: clamp(26px, 8.4vw, 46px); }
+      .lead { font-size: clamp(16px, 4.8vw, 20px); }
+      .principles svg { max-height: 240px; }
+      .principles h3 { margin-top: 16px; }
+      .principles p { padding-right: 0; }
+      footer .bar { align-items: flex-start; flex-direction: column; }
+      .closing { font-size: 6.8vw; }
+    }
+    @media screen and (max-width: 599px) and (max-height: 760px) and (orientation: portrait) {
+      .cover .controls { min-height: 52px; }
+      .poster { padding-block: 16px 4px; gap: 6px; }
+      h1 { width: min(62vw, 30svh); }
+      .purpose { margin-top: 12px; }
+      .model { max-height: 33svh; }
+    }
+    @media screen and (min-width: 600px) and (orientation: portrait) {
+      .poster { grid-template-columns: 1fr; gap: 12px; padding-block: 2svh 1svh; }
+      .poster > div { display: flex; justify-content: space-between; align-items: end; }
+      h1 { width: min(40vw, 30svh); }
+      .purpose { margin: 0; font-size: 2.6vw; }
+      .model { width: 100%; margin: 0; max-height: 49svh; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      :root { scroll-behavior: auto; }
+    }
+    @media print {
+      :root { --space: 36px; --gutter: 0px; print-color-adjust: exact; }
+      .cover { min-height: 0; }
+      .cover .wrap, footer .wrap { width: 92%; }
+      header nav, .controls, .arrow { display: none; }
+      h1 { width: 90%; }
+      h2, #position h2 { font-size: 22pt; }
+      body, .purpose { font-size: 10pt; }
+      .lead, h3 { font-size: 14pt; }
+      section, footer, .cover { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="cover blue" id="top">
+    <header class="wrap bar small">
+      <div class="mark"><strong>CDG</strong> BRAND STRATEGY</div>
+      <nav aria-label="ブランド戦略の目次">
+        <a href="#position">戦略の狙い</a>
+        <a href="#practice">協働のかたち</a>
+        <a href="#design">デザイン原則</a>
+        <a href="#plan">実行計画</a>
+      </nav>
+      <a class="arrow" href="index.html">Brand Guide
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 20 4M5 4h15v15"/></svg>
+      </a>
+    </header>
+
+    <div class="wrap poster">
+      <div>
+        <h1 aria-label="HACK THE GRID">
+          <svg viewBox="0 0 386 312" fill="currentColor" fill-rule="evenodd" aria-hidden="true">
+            <path id="letter-h" d="M2 2H30V37H61V2H89V98H61V61H30V98H2Z"/>
+            <path d="M91 98 126 2H158L193 98H163L158 82H125L120 98ZM132 60H151L141.5 28Z"/>
+            <path d="M287 35 260 42C257 31 251 25 240 25C226 25 218 36 218 50S226 75 240 75C251 75 258 69 261 57L288 64C282 87 265 100 240 100C210 100 190 79 190 50S210 0 240 0C264 0 282 13 287 35Z"/>
+            <path d="M294 2H322V38L351 2H385L348 45 386 98H352L329 64 322 72V98H294Z"/>
+            <path d="M2 108H86V132H58V204H30V132H2Z"/>
+            <use href="#letter-h" x="90" y="106"/>
+            <path d="M189 108H264V131H217V145H259V166H217V181H265V204H189Z"/>
+            <path d="M98 244 71 252C68 243 61 237 50 237C36 237 28 247 28 262S36 288 51 288C62 288 69 283 72 275H51V255H100V265C100 293 81 312 50 312C20 312 0 291 0 262S21 212 50 212C74 212 91 224 98 244Z"/>
+            <path d="M107 214H155C179 214 192 227 192 247C192 261 186 271 174 277L196 310H164L146 281H135V310H107ZM135 237V259H151C159 259 164 255 164 248S159 237 151 237Z"/>
+            <path d="M201 214H229V310H201Z"/>
+            <path d="M239 214H279C312 214 332 232 332 262S312 310 279 310H239ZM267 238V286H279C295 286 303 277 303 262S295 238 279 238Z"/>
+          </svg>
+        </h1>
+        <p class="purpose">設計の問いを起点に、<br>新しい選択肢を建築の質へつなぐ。</p>
+      </div>
+
+      <svg class="model" viewBox="0 0 900 756" role="img" aria-labelledby="model-title model-desc">
+        <title id="model-title">連続するアーチの構成模型</title>
+        <desc id="model-desc">同じ断面のアーチを奥行き方向に並べ、一つずつ横へずらすことで、通り抜ける空間にカーブが生まれる。</desc>
+        <defs>
+          <pattern id="ground" width="80" height="80" patternUnits="userSpaceOnUse">
+            <path d="M80 0H0V80" fill="none" stroke="white" stroke-width="1.1"/>
+          </pattern>
+          <path id="arch" d="M0 0V-306H394V0H352V-109A155 155 0 0 0 42-109V0Z"/>
+          <g id="rib" stroke="var(--blue)" stroke-width="1.4" stroke-linejoin="round">
+            <use href="#arch" x="5" y="-5" fill="var(--blue)" stroke="var(--paper)"/>
+            <path d="M0-306 5-311H399L394-306Z" fill="white"/>
+            <path d="M394-306 399-311V-5L394 0Z" fill="var(--blue)" stroke="var(--paper)"/>
+            <use href="#arch" fill="var(--paper)"/>
+          </g>
+          <g id="visitor" stroke="var(--blue)" stroke-width="1" fill="white" paint-order="stroke">
+            <circle cx="0" cy="-48" r="4.2"/>
+            <path d="M-3-43Q-7-42-7-36L-8-23H-6L-4-33-5-19-3 0H1L0-19 4-1H8L4-20 5-33 7-24H9L7-38Q6-43 3-43Z"/>
+          </g>
+        </defs>
+        <path transform="matrix(1 .44 1 -.475 96 516)" d="M-72-56H468V403H-72Z" fill="url(#ground)" opacity=".55"/>
+        <g fill="none" stroke="var(--paper)" stroke-width="1" opacity=".7">
+          <path d="M20 483 564 722M386 324 892 546M18 553 498 325M411 727 888 500"/>
+          <path d="M96 142V550M490 307V729M840 160V579M446 6V396M40 185 492 383 878 199" stroke-dasharray="5 6"/>
+        </g>
+        <g transform="matrix(1 .44 0 1 96 516)">
+          <g id="arcade"></g>
+          <use href="#rib"/>
+        </g>
+        <g fill="none" stroke="white" stroke-width="1.6">
+          <path d="M256 618 303 639M305 630 342 647M574 630 605 644"/>
+        </g>
+        <use href="#visitor" x="256" y="618"/>
+        <use href="#visitor" transform="translate(305 630) scale(-.89 .89)"/>
+        <path fill="white" stroke="var(--blue)" stroke-width="1" paint-order="stroke" d="M571 587q-5-1-4-6t5-4q5 0 4 6l-2 4 6 4 3 9 7 7-2 2-9-7-2-6v11l5 10 9 10-4 1-12-11-4-6-3 11-7 8h-5l8-11 3-14 1-10-5 8-5 3-1-2 5-5 4-10Z"/>
+      </svg>
+    </div>
+
+    <div class="wrap bar small controls">
+      <a class="arrow" href="#position">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path id="down" d="M12 1V22M3 13 12 22 21 13"/></svg>
+        戦略を読む
+      </a>
+      <label class="adjust" hidden>アーチをずらす
+        <input id="shift" type="range" min="0" max="100" value="80">
+      </label>
+    </div>
+  </div>
+
+  <main>
+    <section class="wrap" id="position">
+      <div class="folio small"><span>01</span> POSITIONING <small>ブランド戦略案　社内検討用</small></div>
+      <div class="spread">
+        <h2>最初の相談を、<br><span>一歩早く。</span></h2>
+        <div>
+          <p class="lead">「何を解析するか」を決める前に、<br>「どんな空間にしたいか」を話す。</p>
+          <p>鹿島建設 建築設計本部のCDG（Computational Design Group）は、設計者の手元にまだ一枚のスケッチしかないときから、一緒に考える相手でありたい。</p>
+          <p>光の入り方、人の視線、材料の割り付け。何を変えれば、思い描いた空間に近づくか。設計者と問いを定め、それに合う計算の方法を選ぶ。設計者の手元に、比較できる案と選ぶための根拠を残す。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="practice">
+      <div class="wrap">
+        <div class="folio small"><span>02</span> BRAND CHARACTER <small>協働のかたち</small></div>
+        <div class="spread">
+          <div>
+            <h2>歩く人に、どこで<br>庭を見せるか。</h2>
+            <h3>問いから始める</h3>
+            <p>「思わず奥へ歩いてみたくなる通路にしたい」。設計者のひと言から、中庭の木に目を向ける。入口で緑が見えたほうがいいか。歩くうちに、ふと視界に入るほうがいいか。</p>
+            <h3>設計の可能性をひらく</h3>
+            <p>開口の幅はそのままに、位置だけをずらす。同じ経路を歩いたとき、どの地点から木が見えるかを二案で比べる。緑を道しるべにするか、途中で出会う楽しみを残すかは、設計者が決める。</p>
+          </div>
+          <figure class="plans small">
+            A　入口で見せる
+            <svg viewBox="0 0 520 194" role="img" aria-label="通路の手前に開口を設け、入口から中庭の木が見える平面図">
+              <defs>
+                <pattern id="paving" width="26" height="26" patternUnits="userSpaceOnUse">
+                  <path d="M26 0H0V26" stroke="currentColor" fill="none" opacity=".34"/>
+                </pattern>
+                <g id="plan-base" stroke="currentColor" fill="none">
+                  <path d="M0 0H520V194H0Z" fill="url(#paving)" stroke="none"/>
+                  <path d="M0 188H520" stroke-width="7"/>
+                  <path d="M8 155H507" stroke-dasharray="9 4"/>
+                  <path d="M492 150 508 155 492 160Z" fill="currentColor"/>
+                  <g transform="translate(390 55)">
+                    <circle r="43" stroke-dasharray="3 3"/>
+                    <path d="M-29-12Q-29-33-14-30Q-2-44 12-31Q34-33 32-11Q46 3 31 13Q26 33 11 31Q-2 43-14 32Q-31 32-31 16Q-44-1-29-12Z"/>
+                    <path d="M-18-19 0 0 12-22M-21 8 0 0 23 7M0 0 5 19"/>
+                    <circle r="3" fill="currentColor"/>
+                  </g>
+                </g>
+              </defs>
+              <path d="M52 155 350 55H430Z" fill="white"/>
+              <use href="#plan-base"/>
+              <path d="M52 155 390 55" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="52" cy="155" r="6" fill="currentColor"/>
+              <path d="M0 108H175M247 108H520" stroke="currentColor" stroke-width="9"/>
+            </svg>
+            B　奥で見せる
+            <svg viewBox="0 0 520 194" role="img" aria-label="同じ幅の開口を奥に移し、通路を進んでから中庭の木が見える平面図">
+              <path d="M282 155 350 55H430Z" fill="white"/>
+              <use href="#plan-base"/>
+              <path d="M282 155 390 55" stroke="currentColor" stroke-width="1.5"/>
+              <circle cx="282" cy="155" r="6" fill="currentColor"/>
+              <path d="M0 108H297M369 108H520" stroke="currentColor" stroke-width="9"/>
+            </svg>
+            <figcaption>通路と中庭の平面スタディ（仮想例）　破線は歩行経路、実線は視線。</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" id="design">
+      <div class="folio small"><span>03</span> DESIGN CONCEPT <small>デザイン原則案</small></div>
+      <div class="spread">
+        <h2>設計の枠を読み解き、<br>自在に組み替える。</h2>
+        <p>「HACK THE GRID」のグリッドは、図面の格子に限らない。敷地の条件も、材料の規格も、いつもの設計手順も、設計を支える枠だ。何を残し、どこを動かせば、別の案が生まれるか。ロゴや図解にも、この考え方を映す。</p>
+      </div>
+      <div class="principles">
+        <div>
+          <svg viewBox="0 0 300 214" aria-hidden="true">
+            <defs>
+              <pattern id="module" x="0" y="2" width="15" height="15" patternUnits="userSpaceOnUse">
+                <path d="M15 0H0V15" fill="none" stroke="currentColor" opacity=".5"/>
+              </pattern>
+              <path id="gate" fill-rule="evenodd" d="M90 167V47H210V167H180V107A30 30 0 0 0 120 107V167Z"/>
+            </defs>
+            <path fill="url(#module)" d="M0 0H300V214H0Z"/>
+            <use href="#gate" fill="none" stroke="currentColor" stroke-width="2"/>
+            <circle cx="150" cy="107" r="30" fill="none" stroke="currentColor"/>
+          </svg>
+          <h3>秩序 <span class="small">Structure</span></h3>
+          <p>図面やグラフの縮尺、基準線、余白をそろえる。違う案を同じ目線で読めるように。</p>
+        </div>
+        <div>
+          <svg viewBox="0 0 300 214" aria-hidden="true">
+            <path fill="url(#module)" d="M0 0H300V214H0Z"/>
+            <use href="#gate" fill="currentColor"/>
+            <use href="#gate" x="-15" y="-15" fill="var(--paper)" stroke="currentColor"/>
+          </svg>
+          <h3>ずらし <span class="small">Shift</span></h3>
+          <p>同じ形を左上にずらし、重なりから別の形を浮かび上がらせる。ロゴや見出しで試す。</p>
+        </div>
+        <div>
+          <svg viewBox="0 0 300 214" aria-hidden="true">
+            <use href="#gate" fill="currentColor"/>
+            <use href="#gate" x="-15" y="-15" fill="var(--blue)"/>
+          </svg>
+          <h3>明快さ <span class="small">Clarity</span></h3>
+          <p>青と淡い青の対比で、見るべき差を絞る。解析図には、前提と設計上の意味を添える。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" id="plan">
+      <div class="folio small"><span>04</span> ROADMAP <small>実行計画案　期間は目安</small></div>
+      <div class="spread">
+        <div>
+          <h2>設計者の言葉で、<br>確かめる。</h2>
+          <p>まず、社内の建築設計者に直近の案件を振り返ってもらう。CDGと仕事をした人には声をかけたきっかけを、まだしたことのない人には相談をためらう理由があったかを聞く。</p>
+          <p>次の案件からは、設計のどの段階で相談があり、協働を通して何を比べられるようになったかを記録する。社外に伝える事例は、設計者と一緒にその変化を確かめてから選ぶ。</p>
+        </div>
+        <ol class="schedule">
+          <li><h3>戦略の検証 <span>2週間</span></h3><p>設計者5〜8名に聞き、CDGの役割を一枚にまとめる。</p></li>
+          <li><h3>表現の方向づけ <span>2週間</span></h3><p>同じメッセージを複数の表現で試し、伝わり方を比べる。</p></li>
+          <li><h3>視覚表現の設計 <span>3〜4週間</span></h3><p>ロゴ、色、書体、図形のルールを組み合わせて検証する。</p></li>
+          <li><h3>実務での試用 <span>3週間</span></h3><p>提案スライドと解析レポートを会議で使い、読みづらい箇所を直す。</p></li>
+          <li><h3>ガイドの整備 <span>2〜3週間</span></h3><p>採用した仕様とテンプレート、更新の手順をWebガイドにまとめる。</p></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="blue">
+    <div class="wrap">
+      <p class="small">次のプロジェクトで、聞きたいひと言。</p>
+      <p class="closing">「まず、CDGと考えよう。」</p>
+      <div class="bar small">
+        <span>Computational Design Group　/　KAJIMA DESIGN</span>
+        <a class="arrow" href="#top">ページの先頭へ <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#down"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const shift = document.getElementById('shift');
+    const arcade = document.getElementById('arcade');
+    const intervals = 28;
+    const ribs = Array.from({ length: intervals }, (_, i) => {
+      const depth = (intervals - i) / intervals;
+      const rib = document.createElementNS(arcade.namespaceURI, 'use');
+      rib.setAttribute('href', '#rib');
+      rib.setAttribute('y', -320 * depth);
+      arcade.append(rib);
+      return { rib, depth };
+    });
+
+    function drawArcade() {
+      for (const { rib, depth } of ribs) {
+        // 両端を固定し、通路の中央に向かってずらし量を増やす。
+        const offset = 2 * shift.valueAsNumber * Math.sin(Math.PI * depth) ** 2;
+        rib.setAttribute('x', 350 * depth - offset);
+      }
+    }
+
+    drawArcade();
+    shift.addEventListener('input', drawArcade);
+    shift.parentElement.hidden = false;
+  </script>
+</body>
+</html>

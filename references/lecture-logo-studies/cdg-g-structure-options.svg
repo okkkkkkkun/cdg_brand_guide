@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1160" role="img" aria-labelledby="title description">
+  <title id="title">CDG字形構造スタディ / Gの右端3案</title>
+  <desc id="description">C、D、GとHACK THE GRIDを同一の幾何学字形で組み、Gの横棒とスパーの接続だけを3案で比較する。全てずらしなし、黒字白地、文字高12単位、線幅3単位の塗り輪郭。</desc>
+  <defs>
+    <style>text { font-family: "Yu Gothic", "Meiryo", "Segoe UI", sans-serif; }</style>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#E85D04" stroke-width="0.7" opacity="0.72" />
+    </pattern>
+    <path id="c-bowl" fill-rule="evenodd" d="M10 1.6 C8.8 0.5 7.5 0 6 0 C2.7 0 0 2.7 0 6 C0 9.3 2.7 12 6 12 C7.6 12 8.8 11.4 10 10.4 L7.9 8.3 C7.4 8.8 6.8 9 6 9 C4.3 9 3 7.7 3 6 C3 4.3 4.3 3 6 3 C6.8 3 7.4 3.2 7.9 3.7 Z" />
+    <path id="d-bowl" fill-rule="evenodd" d="M0 0 H6 C9.3 0 12 2.7 12 6 C12 9.3 9.3 12 6 12 H0 Z M3 3 V9 H6 C7.7 9 9 7.7 9 6 C9 4.3 7.7 3 6 3 Z" />
+    <g id="g-outer" fill="#2D2D2D">
+      <use href="#c-bowl" />
+      <path d="M5.8 4.8 H12 V7.2 H9.2 V9.5 H6 V7.2 H5.8 Z" />
+    </g>
+    <g id="g-inset" fill="#2D2D2D">
+      <use href="#c-bowl" />
+      <path d="M5.8 4.8 H10.2 V7.2 H8.5 V9.5 H6 V7.2 H5.8 Z" />
+    </g>
+    <g id="g-hook" fill="#2D2D2D">
+      <use href="#c-bowl" />
+      <path d="M5.8 4.8 H10.5 V6.8 H8.8 V8.7 L7.1 9.5 L5.8 7.2 Z" />
+    </g>
+    <path id="glyph-H" d="M0 0 H3 V4.5 H9 V0 H12 V12 H9 V7.5 H3 V12 H0 Z" />
+    <path id="glyph-A" fill-rule="evenodd" d="M0 12 L4 0 H8 L12 12 H9 L8.1 9 H3.9 L3 12 Z M4.8 6.6 H7.2 L6 3.4 Z" />
+    <path id="glyph-K" d="M0 0 H3 V4.6 L8.4 0 H12 L6.2 5.6 L12 12 H8.4 L3 6.8 V12 H0 Z" />
+    <path id="glyph-T" d="M0 0 H12 V3 H7.5 V12 H4.5 V3 H0 Z" />
+    <path id="glyph-E" d="M0 0 H12 V3 H3 V4.5 H10 V7.5 H3 V9 H12 V12 H0 Z" />
+    <g id="glyph-R">
+      <use href="#d-bowl" />
+      <path d="M5.5 6 L12 12 H8.2 L3.2 6.8 Z" />
+    </g>
+    <path id="glyph-I" d="M1 0 H11 V2.5 H7.25 V9.5 H11 V12 H1 V9.5 H4.75 V2.5 H1 Z" />
+  </defs>
+
+  <rect width="1800" height="1160" fill="#FFFFFF" />
+  <text x="48" y="58" fill="#2D2D2D" font-size="28" font-weight="700">CDG字形構造スタディ / Gの右端を比較</text>
+  <text x="48" y="92" fill="#475569" font-size="16">文字高12単位 / 線幅3単位 / ずらしなし / 黒字・白地</text>
+  <text x="48" y="118" fill="#475569" font-size="14">C・Dの骨格は共通。Gの横棒とスパーのつなぎ方だけを変え、CDGとHACK THE GRIDで読み比べます。</text>
+
+  <g transform="translate(48 150)">
+    <rect width="548" height="940" fill="#FFFFFF" stroke="#E5E7EB" />
+    <text x="22" y="36" fill="#2D2D2D" font-size="20" font-weight="700">G案 A / 外周へ接続</text>
+    <text x="22" y="62" fill="#475569" font-size="14">横棒を右端まで通し、スパーを下へ伸ばす</text>
+    <g transform="translate(148 92) scale(20)"><use href="#g-outer" /></g>
+    <rect x="148" y="92" width="240" height="240" fill="url(#grid)" />
+    <text x="22" y="374" fill="#2D2D2D" font-size="14">基準字形</text>
+    <g transform="translate(104 402) scale(9)">
+      <use href="#c-bowl" fill="#2D2D2D" />
+      <use href="#d-bowl" transform="translate(14 0)" fill="#2D2D2D" />
+      <use href="#g-outer" transform="translate(28 0)" />
+    </g>
+    <text x="22" y="538" fill="#475569" font-size="13">CDG</text>
+    <text x="22" y="576" fill="#2D2D2D" font-size="14">ワードマークでの確認</text>
+    <g transform="translate(40 600) scale(3.1)">
+      <use href="#glyph-H" fill="#2D2D2D" />
+      <use href="#glyph-A" transform="translate(14 0)" fill="#2D2D2D" />
+      <use href="#c-bowl" transform="translate(28 0)" fill="#2D2D2D" />
+      <use href="#glyph-K" transform="translate(42 0)" fill="#2D2D2D" />
+      <use href="#glyph-T" transform="translate(60 0)" fill="#2D2D2D" />
+      <use href="#glyph-H" transform="translate(74 0)" fill="#2D2D2D" />
+      <use href="#glyph-E" transform="translate(88 0)" fill="#2D2D2D" />
+      <use href="#g-outer" transform="translate(106 0) scale(0.75 1)" />
+      <use href="#glyph-R" transform="translate(120 0)" fill="#2D2D2D" />
+      <use href="#glyph-I" transform="translate(134 0)" fill="#2D2D2D" />
+      <use href="#d-bowl" transform="translate(148 0)" fill="#2D2D2D" />
+    </g>
+    <text x="22" y="790" fill="#475569" font-size="13">GがCと区別しやすい / 右端が強く出る</text>
+  </g>
+
+  <g transform="translate(626 150)">
+    <rect width="548" height="940" fill="#FFFFFF" stroke="#E5E7EB" />
+    <text x="22" y="36" fill="#2D2D2D" font-size="20" font-weight="700">G案 B / 内側スパー</text>
+    <text x="22" y="62" fill="#475569" font-size="14">横棒を外周から離し、内側に終端を置く</text>
+    <g transform="translate(148 92) scale(20)"><use href="#g-inset" /></g>
+    <rect x="148" y="92" width="240" height="240" fill="url(#grid)" />
+    <text x="22" y="374" fill="#2D2D2D" font-size="14">基準字形</text>
+    <g transform="translate(104 402) scale(9)">
+      <use href="#c-bowl" fill="#2D2D2D" />
+      <use href="#d-bowl" transform="translate(14 0)" fill="#2D2D2D" />
+      <use href="#g-inset" transform="translate(28 0)" />
+    </g>
+    <text x="22" y="538" fill="#475569" font-size="13">CDG</text>
+    <text x="22" y="576" fill="#2D2D2D" font-size="14">ワードマークでの確認</text>
+    <g transform="translate(40 600) scale(3.1)">
+      <use href="#glyph-H" fill="#2D2D2D" />
+      <use href="#glyph-A" transform="translate(14 0)" fill="#2D2D2D" />
+      <use href="#c-bowl" transform="translate(28 0)" fill="#2D2D2D" />
+      <use href="#glyph-K" transform="translate(42 0)" fill="#2D2D2D" />
+      <use href="#glyph-T" transform="translate(60 0)" fill="#2D2D2D" />
+      <use href="#glyph-H" transform="translate(74 0)" fill="#2D2D2D" />
+      <use href="#glyph-E" transform="translate(88 0)" fill="#2D2D2D" />
+      <use href="#g-inset" transform="translate(106 0) scale(0.75 1)" />
+      <use href="#glyph-R" transform="translate(120 0)" fill="#2D2D2D" />
+      <use href="#glyph-I" transform="translate(134 0)" fill="#2D2D2D" />
+      <use href="#d-bowl" transform="translate(148 0)" fill="#2D2D2D" />
+    </g>
+    <text x="22" y="790" fill="#475569" font-size="13">右への張り出しを抑える / Gの判別性を確認</text>
+  </g>
+
+  <g transform="translate(1204 150)">
+    <rect width="548" height="940" fill="#FFFFFF" stroke="#E5E7EB" />
+    <text x="22" y="36" fill="#2D2D2D" font-size="20" font-weight="700">G案 C / 角度付きスパー</text>
+    <text x="22" y="62" fill="#475569" font-size="14">横棒とスパーの接合に斜線を使う</text>
+    <g transform="translate(148 92) scale(20)"><use href="#g-hook" /></g>
+    <rect x="148" y="92" width="240" height="240" fill="url(#grid)" />
+    <text x="22" y="374" fill="#2D2D2D" font-size="14">基準字形</text>
+    <g transform="translate(104 402) scale(9)">
+      <use href="#c-bowl" fill="#2D2D2D" />
+      <use href="#d-bowl" transform="translate(14 0)" fill="#2D2D2D" />
+      <use href="#g-hook" transform="translate(28 0)" />
+    </g>
+    <text x="22" y="538" fill="#475569" font-size="13">CDG</text>
+    <text x="22" y="576" fill="#2D2D2D" font-size="14">ワードマークでの確認</text>
+    <g transform="translate(40 600) scale(3.1)">
+      <use href="#glyph-H" fill="#2D2D2D" />
+      <use href="#glyph-A" transform="translate(14 0)" fill="#2D2D2D" />
+      <use href="#c-bowl" transform="translate(28 0)" fill="#2D2D2D" />
+      <use href="#glyph-K" transform="translate(42 0)" fill="#2D2D2D" />
+      <use href="#glyph-T" transform="translate(60 0)" fill="#2D2D2D" />
+      <use href="#glyph-H" transform="translate(74 0)" fill="#2D2D2D" />
+      <use href="#glyph-E" transform="translate(88 0)" fill="#2D2D2D" />
+      <use href="#g-hook" transform="translate(106 0) scale(0.75 1)" />
+      <use href="#glyph-R" transform="translate(120 0)" fill="#2D2D2D" />
+      <use href="#glyph-I" transform="translate(134 0)" fill="#2D2D2D" />
+      <use href="#d-bowl" transform="translate(148 0)" fill="#2D2D2D" />
+    </g>
+    <text x="22" y="790" fill="#475569" font-size="13">幾何学の一貫性 / Gとしての読みやすさを確認</text>
+  </g>
+
+  <text x="48" y="1130" fill="#475569" font-size="14">3案とも既存フォントの模倣ではなく、塗り輪郭による形状スタディです。間隔・光学補正・ずらし操作は未調整です。</text>
+</svg>
