@@ -1,0 +1,41 @@
+﻿No.,書体,スタイル,ウェイト wght,幅 wdth (%),光学サイズ opsz,元資料の識別名
+01,現行,v4,,,,01-CDG-v4
+02,Poppins,Black,900,,,02-CDG-Poppins-900
+03,Montserrat,Black,900,,,03-CDG-Montserrat-900
+04,Jost,Black,900,,,04-CDG-Jost-900
+05,Barlow Condensed,Black,900,,,05-CDG-BarlowCondensed-900
+06,Nunito,Black,900,,,06-CDG-Nunito-900
+07,Dela Gothic One,Regular,400,,,07-CDG-DelaGothicOne-400
+08,Unbounded,Black,900,,,08-CDG-Unbounded-900
+09,Audiowide,Regular,400,,,09-CDG-Audiowide-400
+10,Orbitron,Black,900,,,10-CDG-Orbitron-900
+11,Oxanium,ExtraBold,800,,,11-CDG-Oxanium-800
+12,Chakra Petch,Bold,700,,,12-CDG-ChakraPetch-700
+13,Jost,Bold,700,,,13-CDG-Jost-700
+14,League Spartan,Black,900,,,14-CDG-LeagueSpartan-900
+15,Montserrat,Bold,700,,,15-CDG-Montserrat-700
+16,Raleway,Bold,700,,,16-CDG-Raleway-700
+17,Sora,ExtraBold,800,,,17-CDG-Sora-800
+18,Inter,Bold,700,,,18-CDG-Inter-700
+19,Manrope,Bold,700,,,19-CDG-Manrope-700
+20,IBM Plex Sans,Bold,700,,,20-CDG-IBMPlexSans-700
+21,Space Grotesk,Bold,700,,,21-CDG-SpaceGrotesk-700
+22,Archivo Black,Regular,400,,,22-CDG-ArchivoBlack-400
+23,Archivo,Black · 100%,900,100.0,,23-CDG-Archivo-900-wdth100
+24,Archivo,Black · 125%,900,125.0,,24-CDG-Archivo-900-wdth125
+25,Unbounded,SemiBold,600,,,25-CDG-Unbounded-600
+26,Zen Dots,Regular,400,,,26-CDG-ZenDots-400
+27,Orbitron,SemiBold,600,,,27-CDG-Orbitron-600
+28,Russo One,Regular,400,,,28-CDG-RussoOne-400
+29,Tektur,Black · 100%,900,100.0,,29-CDG-Tektur-900-wdth100
+30,Tektur,Black · 75%,900,75.0,,30-CDG-Tektur-900-wdth75
+31,Bungee,Regular,400,,,31-CDG-Bungee-400
+32,Archivo,Black · 75%,900,75,,32-CDG-Archivo-900-wdth75
+33,Bebas Neue,Regular,400,,,33-CDG-BebasNeue-400
+34,Oswald,Bold,700,,,34-CDG-Oswald-700
+35,DM Mono,Regular,400,,,35-CDG-DMMono-400
+36,IBM Plex Mono,Bold,700,,,36-CDG-IBMPlexMono-700
+37,Alfa Slab One,Regular,400,,,37-CDG-AlfaSlabOne-400
+38,Fraunces,Bold,700,,,38-CDG-Fraunces-700
+39,Bodoni Moda,Bold,700,,11.0,39-CDG-BodoniModa-700
+40,Bodoni Moda,Black,900,,11.0,40-CDG-BodoniModa-900
